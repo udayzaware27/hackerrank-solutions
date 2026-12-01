@@ -6,7 +6,7 @@
 # Platform    HackerRank
 # Language    python3
 # Status      Accepted
-# Submitted   2026-11-29, 07:33 p.m.
+# Submitted   2026-12-01, 09:03 a.m.
 # ──────────────────────────────────────────────────
 
 
@@ -24,4 +24,4 @@ if __name__ == '__main__':
     marks = student_marks[query_name]
     average = sum(marks) / len(marks)
 
-    print(f"{average:.2f}")
+    print(f"{average:.2f}") 
