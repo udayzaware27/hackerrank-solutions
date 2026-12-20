@@ -6,7 +6,7 @@
 -- Platform    HackerRank
 -- Language    db2
 -- Status      Accepted
--- Submitted   2026-12-16, 06:53 p.m.
+-- Submitted   2026-12-20, 11:49 p.m.
 -- ──────────────────────────────────────────────────
 
 
